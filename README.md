@@ -2,6 +2,9 @@
 
 Ukázky automatizace prohlížeče rozdělené podle testovaných funkcí.
 
+> **Kde začít**  
+> [První ukázka prohlížeče](BrowserTests/demoBrowser1Git.py) – najdi příkaz, který otevírá stránku. Pak pokračuj výběrem prvků přes CSS.
+
 | Kde začít | Co se zde procvičuje |
 | --- | --- |
 | [BrowserTests](BrowserTests/) | Ovládání prohlížeče |
